@@ -15,4 +15,5 @@ mavenCentral()
 }
 
 rootProject.name = "DREAMMATE"
+
 include(":app")
